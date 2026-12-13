@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment: Login Page</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <main class="page-card">
+    <section class="left-panel">
+      <div>
+        <a href="#" class="brand">Digital</a>
+
+        <h1 class="headline">
+          Artificial Intelligence Driving<br />
+          Results For The Travel Industry
+        </h1>
+        <p class="subtext">Welcome back! Please login to your account.</p>
+
+        <form onsubmit="event.preventDefault(); alert('Login submitted!');">
+          <div class="input-group">
+            <div class="input-box">
+              <label for="email">Email Address</label>
+              <input
+                id="email"
+                type="email"
+                value="badalbist@gmail.com"
+                required
+              />
+            </div>
+            <div class="input-box">
+              <label for="password">Password</label>
+              <input
+                id="password"
+                type="password"
+                value="12345678901234567890"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-meta">
+            <label class="remember-me">
+              <input type="checkbox" checked />
+              <span>Remember Me</span>
+            </label>
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="btn btn-login">Login</button>
+            <button type="button" class="btn btn-signup">Sign Up</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="social-login">
+        <span>Or login with</span>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Google</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="right-panel">
+      <nav class="top-nav" aria-label="Primary Navigation">
+        <a href="#" class="active">Home</a>
+        <a href="#">About us</a>
+        <a href="#">Blog</a>
+        <a href="#">Pricing</a>
+      </nav>
+
+      <div class="illustration-wrap">
+        <svg viewBox="0 0 360 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Person riding a bicycle">
+          <!-- Subtle envelope backdrop -->
+          <path d="M125 92L185 56L245 92V148H125V92Z" fill="#e6e6e6" />
+          <path d="M125 92L185 126L245 92" stroke="#d4d4d4" stroke-width="2" />
+
+          <!-- Rear & Front Wheels -->
+          <circle cx="115" cy="176" r="38" stroke="#1b2668" stroke-width="4" fill="#e9eefc" />
+          <circle cx="115" cy="176" r="5" fill="#1b2668" />
+          <circle cx="242" cy="176" r="38" stroke="#1b2668" stroke-width="4" fill="#e9eefc" />
+          <circle cx="242" cy="176" r="5" fill="#1b2668" />
+
+          <!-- Bicycle Frame (Light Blue) -->
+          <path d="M115 176L164 176L218 126L154 126L115 176Z" stroke="#8fb3ff" stroke-width="5" stroke-linejoin="round" />
+          <path d="M154 126L164 176" stroke="#8fb3ff" stroke-width="5" />
+          <path d="M218 126L242 176" stroke="#8fb3ff" stroke-width="5" stroke-linecap="round" />
+
+          <!-- Seat & Handlebars -->
+          <path d="M144 123H164" stroke="#1b2668" stroke-width="5" stroke-linecap="round" />
+          <path d="M218 126L211 106L225 104" stroke="#1b2668" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+          <!-- Rider Legs & Shoes -->
+          <path d="M168 116L184 148L165 168" stroke="#5b7fe8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+          <ellipse cx="161" cy="171" rx="8" ry="4.5" fill="#1b2668" />
+
+          <!-- Rider Torso (Dark Navy Jacket) -->
+          <path d="M156 82C168 76 186 78 194 90L182 122L153 116L156 82Z" fill="#232c63" />
+
+          <!-- Rider Arm reaching to handlebar -->
+          <path d="M182 90L212 108" stroke="#232c63" stroke-width="9" stroke-linecap="round" />
+          <circle cx="214" cy="109" r="4" fill="#f3c39b" />
+
+          <!-- Head & Cap -->
+          <circle cx="186" cy="63" r="11" fill="#f3c39b" />
+          <path d="M174 59C176 48 193 46 200 54L208 57L198 61H174V59Z" fill="#f2b824" />
+          <path d="M178 58C181 54 188 54 191 58" stroke="#1b2668" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

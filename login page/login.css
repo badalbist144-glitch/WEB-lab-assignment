@@ -1,0 +1,256 @@
+:root {
+  --primary: #3b49df;
+  --primary-hover: #2f3cc7;
+  --canvas-bg: #e6e6e6;
+  --left-bg: #ffffff;
+  --right-bg: #f4f4f4;
+  --text-dark: #4a4a4a;
+  --text-muted: #8c8c8c;
+  --border-light: #dcdcdc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--canvas-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.page-card {
+  width: 100%;
+  max-width: 960px;
+  min-height: 540px;
+  display: grid;
+  grid-template-columns: 44% 56%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  background-color: var(--left-bg);
+}
+
+/* Left Column */
+.left-panel {
+  background-color: var(--left-bg);
+  padding: 36px 44px 36px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brand {
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 34px;
+}
+
+.headline {
+  color: var(--primary);
+  font-size: 22px;
+  line-height: 1.32;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtext {
+  color: var(--text-muted);
+  font-size: 11.5px;
+  margin-bottom: 24px;
+}
+
+.input-group {
+  border: 1px solid var(--border-light);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.input-box {
+  padding: 8px 12px;
+  background-color: #ffffff;
+}
+
+.input-box + .input-box {
+  border-top: 1px solid var(--border-light);
+}
+
+.input-box label {
+  display: block;
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 3px;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 11.5px;
+  color: var(--primary);
+  font-weight: 500;
+  background: transparent;
+}
+
+.form-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.remember-me {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+  width: 11px;
+  height: 11px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  color: var(--primary);
+}
+
+.btn-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.btn {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 8px 22px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-login {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: 1px solid var(--primary);
+}
+
+.btn-login:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-signup {
+  background-color: #ffffff;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.btn-signup:hover {
+  background-color: #f3f5ff;
+}
+
+.social-login {
+  font-size: 10.5px;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.social-links {
+  display: inline-flex;
+  gap: 14px;
+}
+
+.social-links a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Right Column */
+.right-panel {
+  background-color: var(--right-bg);
+  padding: 36px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 28px;
+  font-size: 11.5px;
+}
+
+.top-nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  padding-bottom: 3px;
+}
+
+.top-nav a.active {
+  color: var(--primary);
+  font-weight: 600;
+  border-bottom: 1.5px solid var(--primary);
+}
+
+.top-nav a:hover {
+  color: var(--primary);
+}
+
+.illustration-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 16px;
+}
+
+.illustration-wrap svg {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+}
+
+@media (max-width: 780px) {
+  .page-card {
+    grid-template-columns: 1fr;
+  }
+
+  .left-panel,
+  .right-panel {
+    padding: 28px 24px;
+  }
+
+  .top-nav {
+    justify-content: flex-start;
+    gap: 18px;
+    margin-bottom: 20px;
+  }
+}
