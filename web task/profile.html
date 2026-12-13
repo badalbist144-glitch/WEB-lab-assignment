@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Page</title>
+</head>
+<body>
+
+    <header id="top">
+        <h1>Badal Bist</h1>
+        <p>Computer Engineering Student who is beginner in web development and programming.</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="./Images/photo.jpeg" alt="Profile Photo" width="150">
+            <p>I am a 3rd computer engineering student with a passion for web development. I am currently learning HTML and CSS to build my own portfolio website under the guidance of my instructors. i got basic knowledge of programming and web development from my lab 1 assignment.</p>
+           
+
+            <p>
+                <a href="https://www.freecodecamp.org/" 
+                target="_blank" rel="noopener">FreeCodeCamp</a> through where i am learning web development.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>Education</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor (Running)</td>
+                        <td>ACEM</td>
+                        <td>2023 - present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Radiant higher secondary school</td>
+                        <td>2020 - 2022</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Gyan Batika Boarding School</td>
+                        <td>2020</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+            <h3>My Hobbies</h3>
+            <ul>
+                <li>Badminton</li>
+                <li>video editing</li>
+                <li>Traveling</li>
+                <li>Calisthenics</li>
+            </ul>
+            <h3>My Goals This Semester</h3>
+            <ol>
+                <li>Learn HTML and CSS</li>
+                <li>Improve my python programming skills</li>
+                <li>Learning web development</li>
+            </ol>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" required>
+                <br><br>
+                <label for="phone">Phone:</label>
+                <input type="tel" name="phone" id="phone" pattern="[0-9]{10}"
+                    maxlength="10"  required>
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender:</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+                <br><br>
+
+                <label for="program">Program:</label>
+                <select name="program" id="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="Computer Engineering">BCT</option>
+                    <option value="Civil Engineering">BCE</option>
+                    <option value="Mechanical Engineering">BME</option>
+                </select>
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests:</legend>
+                    <input type="checkbox" id="ML" name="interests" value="Machine Learning">
+                    <label for="ML">Machine Learning</label>
+                    <input type="checkbox" id="Badminton" name="interests" value="Badminton">
+                    <label for="Badminton">Badminton</label>
+                    <input type="checkbox" id="video-editing" name="interests" value="video editing">
+                    <label for="video-editing">video editing</label>
+                </fieldset>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="6" cols="20"></textarea>
+                <br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Badal Bist | <a href="#top">Back to top</a>
+        </p>  
+    </footer>
+
+</body>
+</html>
